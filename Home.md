@@ -2,3 +2,5 @@
 * 1. 연습1
 * 2. 연습2
 * 3. 연습3
+
+[나만의 페이지](https://github.com/hansei-it/testgit23/wiki/%EB%82%98%EB%A7%8C%EC%9D%98-Page-%EC%9E%91%EC%84%B1.)
